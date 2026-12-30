@@ -1,0 +1,513 @@
+[
+ {
+  "name": "cdn.jsdelivr.net/gh/Guov",
+  "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+  "type": "text",
+  "sites": 0,
+  "sub": 3236
+ },
+ {
+  "name": "raw.githubusercontent.co",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/tvlive.txt",
+  "type": "text",
+  "sites": 0,
+  "sub": 1420
+ },
+ {
+  "name": "raw.githubusercontent.co·2",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/list.m3u",
+  "type": "text",
+  "sites": 0,
+  "sub": 860
+ },
+ {
+  "name": "raw.githubusercontent.co·3",
+  "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/单仓聚合.json",
+  "type": "json",
+  "sites": 624,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·4",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+  "type": "json",
+  "sites": 298,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·5",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
+  "type": "json",
+  "sites": 246,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·6",
+  "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json",
+  "type": "json",
+  "sites": 234,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·7",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/js.json",
+  "type": "json",
+  "sites": 222,
+  "sub": 0
+ },
+ {
+  "name": "sakurabytecore.github.io",
+  "url": "https://sakurabytecore.github.io/subHub/tvbox.json",
+  "type": "json",
+  "sites": 206,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·8",
+  "url": "https://raw.githubusercontent.com/golduck01/tvbox-json/master/0820.json",
+  "type": "json",
+  "sites": 168,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·9",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
+  "type": "json",
+  "sites": 154,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·10",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+  "type": "json",
+  "sites": 153,
+  "sub": 0
+ },
+ {
+  "name": "gh-proxy.com/raw.githubu",
+  "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+  "type": "json",
+  "sites": 151,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·11",
+  "url": "https://raw.githubusercontent.com/amoylel/tvbox-spider/master/jsm.json",
+  "type": "json",
+  "sites": 136,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·12",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/0825.json",
+  "type": "json",
+  "sites": 135,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·13",
+  "url": "https://raw.githubusercontent.com/zhughe/tvbox/master/0821.json",
+  "type": "json",
+  "sites": 132,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·14",
+  "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json",
+  "type": "json",
+  "sites": 123,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·15",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
+  "type": "json",
+  "sites": 111,
+  "sub": 0
+ },
+ {
+  "name": "clun.top/box.json",
+  "url": "https://clun.top/box.json",
+  "type": "json",
+  "sites": 110,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·16",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/367.json",
+  "type": "json",
+  "sites": 106,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·17",
+  "url": "https://raw.githubusercontent.com/Willie98/tvbox/master/0825.json",
+  "type": "json",
+  "sites": 103,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·18",
+  "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json",
+  "type": "json",
+  "sites": 99,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·19",
+  "url": "https://raw.githubusercontent.com/zheng197600/tvbox/main/0820.json",
+  "type": "json",
+  "sites": 99,
+  "sub": 0
+ },
+ {
+  "name": "9763.kstore.vip/aowu.jso",
+  "url": "https://9763.kstore.vip/aowu.json",
+  "type": "json",
+  "sites": 88,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·20",
+  "url": "https://raw.githubusercontent.com/amoylel/tvbox-spider/master/0821.json",
+  "type": "json",
+  "sites": 86,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·21",
+  "url": "https://raw.githubusercontent.com/OwnerCM/Mybox/main/tvbox.json",
+  "type": "json",
+  "sites": 83,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·22",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json",
+  "type": "json",
+  "sites": 77,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·23",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+  "type": "json",
+  "sites": 77,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·24",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
+  "type": "json",
+  "sites": 77,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·25",
+  "url": "https://raw.githubusercontent.com/bangzili/tvbox/main/0821.json",
+  "type": "json",
+  "sites": 76,
+  "sub": 0
+ },
+ {
+  "name": "www.252035.xyz/p/jsm.jso",
+  "url": "https://www.252035.xyz/p/jsm.json",
+  "type": "json",
+  "sites": 74,
+  "sub": 0
+ },
+ {
+  "name": "jihulab.com/z-blog/xh2/-",
+  "url": "https://jihulab.com/z-blog/xh2/-/raw/main/t.json",
+  "type": "json",
+  "sites": 72,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·26",
+  "url": "https://raw.githubusercontent.com/golduck01/tvbox-json/master/0826.json",
+  "type": "json",
+  "sites": 71,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·27",
+  "url": "https://raw.githubusercontent.com/bangzili/tvbox/main/0820.txt",
+  "type": "json",
+  "sites": 65,
+  "sub": 0
+ },
+ {
+  "name": "gitlab.com/noimank/tvbox",
+  "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+  "type": "json",
+  "sites": 64,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·28",
+  "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json",
+  "type": "json",
+  "sites": 62,
+  "sub": 0
+ },
+ {
+  "name": "jinenge.us.kg/app/tvbox/",
+  "url": "https://jinenge.us.kg/app/tvbox/tvbox.json",
+  "type": "json",
+  "sites": 59,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·29",
+  "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/shiguang.json",
+  "type": "json",
+  "sites": 0,
+  "sub": 54
+ },
+ {
+  "name": "raw.githubusercontent.co·30",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/0826.json",
+  "type": "json",
+  "sites": 54,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·31",
+  "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
+  "type": "json",
+  "sites": 53,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·32",
+  "url": "https://raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/tvbox.json",
+  "type": "json",
+  "sites": 52,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·33",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/XYQ.json",
+  "type": "json",
+  "sites": 49,
+  "sub": 0
+ },
+ {
+  "name": "ztha.top/TVBox/thdjk.jso",
+  "url": "https://ztha.top/TVBox/thdjk.json",
+  "type": "json",
+  "sites": 48,
+  "sub": 0
+ },
+ {
+  "name": "gh-proxy.org/raw.githubu",
+  "url": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
+  "type": "json",
+  "sites": 47,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·34",
+  "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
+  "type": "json",
+  "sites": 43,
+  "sub": 0
+ },
+ {
+  "name": "www.252035.xyz/z/FongMi.",
+  "url": "https://www.252035.xyz/z/FongMi.json",
+  "type": "json",
+  "sites": 43,
+  "sub": 0
+ },
+ {
+  "name": "47.120.41.246:8025/vip/v",
+  "url": "http://47.120.41.246:8025/vip/vip/tv.json",
+  "type": "json",
+  "sites": 37,
+  "sub": 0
+ },
+ {
+  "name": "700sjro44343.vicp.fun/eg",
+  "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+  "type": "json",
+  "sites": 34,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·35",
+  "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/tinghao.json",
+  "type": "json",
+  "sites": 0,
+  "sub": 32
+ },
+ {
+  "name": "raw.githubusercontent.co·36",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/0827.json",
+  "type": "json",
+  "sites": 32,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·37",
+  "url": "https://raw.githubusercontent.com/Willie98/tvbox/master/0822.json",
+  "type": "json",
+  "sites": 30,
+  "sub": 0
+ },
+ {
+  "name": "jihulab.com/jyqhkd/kd/-/",
+  "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
+  "type": "json",
+  "sites": 28,
+  "sub": 0
+ },
+ {
+  "name": "www.yingm.cc/dm/dm.json",
+  "url": "https://www.yingm.cc/dm/dm.json",
+  "type": "json",
+  "sites": 27,
+  "sub": 0
+ },
+ {
+  "name": "home.jundie.top:81/top98",
+  "url": "http://home.jundie.top:81/top98.json",
+  "type": "json",
+  "sites": 24,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·38",
+  "url": "https://raw.githubusercontent.com/UndCover/PyramidStore/main/py.json",
+  "type": "json",
+  "sites": 23,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·39",
+  "url": "https://raw.githubusercontent.com/bangzili/tvbox/main/0829.json",
+  "type": "json",
+  "sites": 23,
+  "sub": 0
+ },
+ {
+  "name": "jihulab.com/ygbh1/box/-/",
+  "url": "https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json",
+  "type": "json",
+  "sites": 0,
+  "sub": 22
+ },
+ {
+  "name": "github.catvod.com/raw.gi",
+  "url": "https://github.catvod.com/raw.githubusercontent.com/tushen6/Tomorrow/master/lmw.json",
+  "type": "json",
+  "sites": 0,
+  "sub": 16
+ },
+ {
+  "name": "12586.kstore.space/123.t",
+  "url": "https://12586.kstore.space/123.txt",
+  "type": "json",
+  "sites": 0,
+  "sub": 14
+ },
+ {
+  "name": "jihulab.com/546199810/hx",
+  "url": "https://jihulab.com/546199810/hx/-/raw/main/jjtz.txt",
+  "type": "json",
+  "sites": 0,
+  "sub": 13
+ },
+ {
+  "name": "raw.githubusercontent.co·40",
+  "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
+  "type": "json",
+  "sites": 12,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·41",
+  "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json",
+  "type": "json",
+  "sites": 0,
+  "sub": 9
+ },
+ {
+  "name": "hb.小虎斑.site:25252/仅供测试",
+  "url": "http://hb.小虎斑.site:25252/仅供测试",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ },
+ {
+  "name": "new.王二小放牛娃.top",
+  "url": "http://new.王二小放牛娃.top",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ },
+ {
+  "name": "www.xn--nsr30bl8nb2kyt7a",
+  "url": "http://www.xn--nsr30bl8nb2kyt7a8vs.top/tv",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ },
+ {
+  "name": "www.饭太硬.cc/tv",
+  "url": "http://www.饭太硬.cc/tv",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ },
+ {
+  "name": "肥猫.net",
+  "url": "http://肥猫.net",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ },
+ {
+  "name": "tv.菜妮丝.top",
+  "url": "https://tv.菜妮丝.top",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ },
+ {
+  "name": "www.iyouhun.com/tv/dc",
+  "url": "https://www.iyouhun.com/tv/dc",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ },
+ {
+  "name": "www.myyinghe.com/tv-box/",
+  "url": "https://www.myyinghe.com/tv-box/6885/",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ },
+ {
+  "name": "摸鱼儿",
+  "url": "http://我不是.摸鱼儿.top",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ },
+ {
+  "name": "摸鱼儿·2",
+  "url": "http://fish.y456y.com",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ },
+ {
+  "name": "🚀讴歌线路",
+  "url": "http://tv.nxog.top/m/111.php?ou=公众号欧歌",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ }
+]
