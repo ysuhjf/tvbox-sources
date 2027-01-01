@@ -73,14 +73,14 @@
   "name": "raw.githubusercontent.co·9",
   "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
   "type": "json",
-  "sites": 154,
+  "sites": 159,
   "sub": 0
  },
  {
   "name": "raw.githubusercontent.co·10",
   "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
   "type": "json",
-  "sites": 153,
+  "sites": 158,
   "sub": 0
  },
  {
@@ -178,7 +178,7 @@
   "name": "raw.githubusercontent.co·21",
   "url": "https://raw.githubusercontent.com/OwnerCM/Mybox/main/tvbox.json",
   "type": "json",
-  "sites": 83,
+  "sites": 81,
   "sub": 0
  },
  {
@@ -207,13 +207,6 @@
   "url": "https://raw.githubusercontent.com/bangzili/tvbox/main/0821.json",
   "type": "json",
   "sites": 76,
-  "sub": 0
- },
- {
-  "name": "www.252035.xyz/p/jsm.jso",
-  "url": "https://www.252035.xyz/p/jsm.json",
-  "type": "json",
-  "sites": 74,
   "sub": 0
  },
  {
@@ -294,6 +287,13 @@
   "sub": 0
  },
  {
+  "name": "gh-proxy.org/raw.githubu",
+  "url": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
+  "type": "json",
+  "sites": 48,
+  "sub": 0
+ },
+ {
   "name": "ztha.top/TVBox/thdjk.jso",
   "url": "https://ztha.top/TVBox/thdjk.json",
   "type": "json",
@@ -301,22 +301,8 @@
   "sub": 0
  },
  {
-  "name": "gh-proxy.org/raw.githubu",
-  "url": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
-  "type": "json",
-  "sites": 47,
-  "sub": 0
- },
- {
   "name": "raw.githubusercontent.co·34",
   "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
-  "type": "json",
-  "sites": 43,
-  "sub": 0
- },
- {
-  "name": "www.252035.xyz/z/FongMi.",
-  "url": "https://www.252035.xyz/z/FongMi.json",
   "type": "json",
   "sites": 43,
   "sub": 0
@@ -448,15 +434,15 @@
   "sub": 0
  },
  {
-  "name": "tjf1100.serv00.net/",
-  "url": "http://tjf1100.serv00.net/",
+  "name": "new.王二小放牛娃.top",
+  "url": "http://new.王二小放牛娃.top",
   "type": "web",
   "sites": 0,
   "sub": 0
  },
  {
-  "name": "new.王二小放牛娃.top",
-  "url": "http://new.王二小放牛娃.top",
+  "name": "tjf1100.serv00.net/",
+  "url": "http://tjf1100.serv00.net/",
   "type": "web",
   "sites": 0,
   "sub": 0
