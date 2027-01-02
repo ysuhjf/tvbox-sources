@@ -73,14 +73,14 @@
   "name": "raw.githubusercontent.co·9",
   "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
   "type": "json",
-  "sites": 159,
+  "sites": 154,
   "sub": 0
  },
  {
   "name": "raw.githubusercontent.co·10",
   "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
   "type": "json",
-  "sites": 158,
+  "sites": 153,
   "sub": 0
  },
  {
@@ -119,17 +119,17 @@
   "sub": 0
  },
  {
-  "name": "raw.githubusercontent.co·15",
-  "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
-  "type": "json",
-  "sites": 111,
-  "sub": 0
- },
- {
   "name": "clun.top/box.json",
   "url": "https://clun.top/box.json",
   "type": "json",
   "sites": 110,
+  "sub": 0
+ },
+ {
+  "name": "raw.githubusercontent.co·15",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
+  "type": "json",
+  "sites": 106,
   "sub": 0
  },
  {
@@ -157,7 +157,7 @@
   "name": "raw.githubusercontent.co·19",
   "url": "https://raw.githubusercontent.com/zheng197600/tvbox/main/0820.json",
   "type": "json",
-  "sites": 99,
+  "sites": 91,
   "sub": 0
  },
  {
@@ -343,13 +343,6 @@
   "sub": 0
  },
  {
-  "name": "jihulab.com/jyqhkd/kd/-/",
-  "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
-  "type": "json",
-  "sites": 28,
-  "sub": 0
- },
- {
   "name": "www.yingm.cc/dm/dm.json",
   "url": "https://www.yingm.cc/dm/dm.json",
   "type": "json",
@@ -492,6 +485,13 @@
  {
   "name": "摸鱼儿·2",
   "url": "http://fish.y456y.com",
+  "type": "web",
+  "sites": 0,
+  "sub": 0
+ },
+ {
+  "name": "短剧📚在线",
+  "url": "http://jiduo.3116598.xyz",
   "type": "web",
   "sites": 0,
   "sub": 0
